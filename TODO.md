@@ -1,0 +1,14 @@
+- [x] Crear ProductDTO.cs en Core/DTOs/
+- [x] Crear IProductRepository.cs en Core/Interfaces/
+- [x] Crear ProductRepository.cs en Infrastructure/Repositories/
+- [x] Crear IProductService.cs en Core/Interfaces/
+- [x] Crear ProductService.cs en Core/Services/
+- [x] Crear ProductController.cs en API/Controllers/
+- [x] Actualizar Program.cs para registrar dependencias
+- [x] Cambiar DELETE a lógico para evitar conflictos de FK
+- [x] Probar endpoints en Postman
+- [x] Fix 400 Bad Request on PUT /api/Product/{id} by modifying PUT to use ProductUpdateDTO without Id
+  - [x] Add ProductUpdateDTO to ProductDTO.cs
+  - [x] Update IProductService.cs to change UpdateProduct signature
+  - [x] Update ProductService.cs UpdateProduct method
+  - [x] Update ProductController.cs PUT method to use ProductUpdateDTO
